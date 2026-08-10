@@ -3,7 +3,8 @@
     "allow": [
       "WebSearch",
       "WebFetch(domain:github.com)",
-      "Bash(conda run:*)"
+      "Bash(conda run:*)",
+      "Bash(dir \"D:\\\\VSCODE\\\\Mineru-OCR\")"
     ]
   }
 }
